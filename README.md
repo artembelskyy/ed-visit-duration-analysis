@@ -128,4 +128,4 @@ The project uses PostgreSQL import mode. Refresh requires a server connection an
 
 ## Acknowledgment
 
-Data are provided by the U.S. Centers for Medicare & Medicaid Services. This independent portfolio project is not affiliated with CMS.
+Data was provided by the U.S. Centers for Medicare & Medicaid Services. This independent portfolio project is not affiliated with CMS.
