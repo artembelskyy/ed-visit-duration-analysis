@@ -2,7 +2,7 @@
 
 How does ED visit duration vary across hospitals, and what patterns do we see across patient volume, ownership, geography, and hospital ratings?
 
-I used publicly available Centers for Medicare & Medicaid Services (CMS) data to build a hospital-level dataset, explore it in Python, query it in PostgreSQL, and present our comparisons in Power BI. The project covers **4,658 hospitals**, with overall ED duration reported for **4,052 hospitals (87.0%)**.
+To answer these questions, I used publicly available Centers for Medicare & Medicaid Services (CMS) data to build a hospital-level dataset and explored it in Python, queried it in PostgreSQL, and presented finished analysis in Power BI. This project covers **4,658 hospitals**, with the overall ED visit duration reported for **4,052 hospitals (87.0%)**.
 
 **Tools:** Python, pandas, Matplotlib, Jupyter Notebook, PostgreSQL, SQL, Power Query, DAX, Power BI
 
@@ -16,9 +16,9 @@ I used publicly available Centers for Medicare & Medicaid Services (CMS) data to
 
 ## Dashboard
 
-![Emergency Department Visit Overview with hospital counts, ED duration comparisons, and state, ownership, and volume filters.](assets/ed_dashboard.png)
+![Emergency Department Visit Overview with hospital counts and ED duration comparisons, as well as state, ownership, and volume filters.](assets/ed_dashboard.png)
 
-The full-dataset dashboard shows **163 minutes** as the rounded mean of reported hospital medians. Its slicers support exploring state, ownership, and ED volume together.
+The full-dataset dashboard shows **163 minutes** as the rounded mean of reported hospital median ED visit durations. Its slicers support exploring state, ownership, and ED volume together.
 
 ## Main Findings
 
