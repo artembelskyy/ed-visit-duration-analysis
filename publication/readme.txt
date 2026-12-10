@@ -30,20 +30,20 @@ An end-to-end healthcare data analytics portfolio project using publicly availab
 - [x] Evaluate correlations with hospital quality ratings
 - [x] Create and document visualizations
 - [x] Validate notebook execution
-- [ ] Optional: Statistical modeling
+- [x] Optional: Statistical modeling
 
 ### Phase 4: Power BI
-- [ ] Build KPI measures
-- [ ] Create visualizations
-- [ ] Develop an interactive dashboard
-- [ ] Validate dashboard results against Python and SQL
+- [x] Build KPI measures
+- [x] Create visualizations
+- [x] Develop an interactive dashboard
+- [x] Validate dashboard results against Python and SQL
 
 ### Phase 5: Portfolio / GitHub
-- [ ] Document data sources and methodology
-- [ ] Summarize key findings and limitations
-- [ ] Add dashboard screenshots
-- [ ] Finalize README and repository structure
-- [ ] Publish project on GitHub
+- [x] Document data sources and methodology
+- [x] Summarize key findings and limitations
+- [x] Add dashboard screenshots
+- [x] Finalize README and repository structure
+- [x] Publish project on GitHub
 
 ## Important Measurement Note
 
