@@ -4,11 +4,14 @@ How does ED visit duration vary across hospitals, and what patterns do we see ac
 
 I used publicly available Centers for Medicare & Medicaid Services (CMS) data to build a hospital-level dataset, explore it in Python, query it in PostgreSQL, and present our comparisons in Power BI. The project covers **4,658 hospitals**, with overall ED duration reported for **4,052 hospitals (87.0%)**.
 
+> **[Read the full publication notebook →](publication/ED%20Wait%20Time%20Analysis%20Publication.ipynb)**
+>
+> Follow the complete analysis, from data collection and cleaning to Python exploration, SQL results, and the Power BI dashboard.
+
 **Tools:** Python, pandas, Matplotlib, Jupyter Notebook, PostgreSQL, SQL, Power Query, DAX, Power BI
 
 ## Explore the Project
 
-- [Read the publication notebook](publication/ED%20Wait%20Time%20Analysis%20Publication.ipynb) for the full workflow, code, tables, charts, SQL results, and interpretations.
 - [Download the Power BI report](powerbi/ED_Wait_Times_Portfolio.pbix) to explore the saved dashboard in Power BI Desktop.
 - [Browse the Power BI project](powerbi/ED_Wait_Times_Portfolio.pbip), [report definitions](powerbi/ED_Wait_Times_Portfolio.Report/), and [semantic model](powerbi/ED_Wait_Times_Portfolio.SemanticModel/).
 - [Read the annotated Python scripts](src/) and [SQL queries](sql/).
