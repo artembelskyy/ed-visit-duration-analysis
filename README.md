@@ -1,12 +1,14 @@
 # Emergency Department Visit Duration Analysis
 
+Welcome, viewer! This is my first, complete data analysis project. It was a multi-week delight of a journey to make this and I've learned a ton in the process, very grateful. Without further ado lets get into it. 
+
 How does ED visit duration vary across hospitals, and what patterns do we see across patient volume, ownership, geography, and hospital ratings?
 
-To answer these questions, I used publicly available Centers for Medicare & Medicaid Services (CMS) data to build a hospital-level dataset and explored it in Python, queried it in PostgreSQL, and presented finished analysis in Power BI. This project covers **4,658 hospitals**, with the overall ED visit duration reported for **4,052 hospitals (87.0%)**.
+To answer these questions, I used publicly available Centers for Medicare & Medicaid Services (CMS) data to build a hospital-level dataset and explore it in Python, query it in PostgreSQL, and present finished analysis in Power BI. This project covers **4,658 hospitals**, with the overall ED visit duration reported for **4,052 hospitals (87.0%)**.
 
 **Tools:** Python, pandas, Matplotlib, Jupyter Notebook, PostgreSQL, SQL, Power Query, DAX, Power BI
 
-## Explore the Project
+## Explore the Project via These Links
 
 - [Read the publication notebook](publication/ED%20Wait%20Time%20Analysis%20Publication.ipynb) for the full workflow, code, tables, charts, SQL results, and interpretations.
 - [Download the Power BI report](powerbi/ED_Wait_Times_Portfolio.pbix) to explore the saved dashboard in Power BI Desktop.
