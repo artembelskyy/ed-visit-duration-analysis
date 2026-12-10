@@ -1,6 +1,6 @@
 # Emergency Department Visit Duration Analysis
 
-Welcome, viewer! This is my first, complete data analysis project. It was a multi-week delight of a journey to make this and I've learned a ton in the process, very grateful. Without further ado lets get into it. 
+Welcome! This is my first complete data analysis project. Building it over several weeks has been a delight, and I've learned a ton along the way. I'm grateful for the experience and excited to share the results. Let's get into it.
 
 How does ED visit duration vary across hospitals, and what patterns do we see across patient volume, ownership, geography, and hospital ratings?
 
