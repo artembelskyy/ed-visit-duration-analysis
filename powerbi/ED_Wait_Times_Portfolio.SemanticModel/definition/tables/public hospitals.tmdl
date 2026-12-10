@@ -1,0 +1,183 @@
+table 'public hospitals'
+	lineageTag: d033880a-d5b6-4b41-a0bd-a001d3ce4d59
+
+	column facility_id
+		dataType: string
+		lineageTag: d85568ad-ac7e-4e64-9190-200817fc26d3
+		summarizeBy: none
+		sourceColumn: facility_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column facility_name
+		dataType: string
+		lineageTag: b50643bd-8ac3-4a38-a5a2-dab1399cf4b6
+		summarizeBy: none
+		sourceColumn: facility_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column address
+		dataType: string
+		lineageTag: 2b4c3a93-686a-412c-b49a-38a4ecefe1a9
+		summarizeBy: none
+		sourceColumn: address
+
+		annotation SummarizationSetBy = Automatic
+
+	column citytown
+		dataType: string
+		lineageTag: faba0559-df3e-4578-9690-4475991c7c62
+		summarizeBy: none
+		sourceColumn: citytown
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		lineageTag: f077979b-1a7e-4c29-a099-856a5b7ebb99
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column zip_code
+		dataType: string
+		lineageTag: fe692e5d-d701-48b7-8dd9-76eeebac7641
+		summarizeBy: none
+		sourceColumn: zip_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column countyparish
+		dataType: string
+		lineageTag: 64d2a344-4bd9-455b-a589-7166f11846a6
+		summarizeBy: none
+		sourceColumn: countyparish
+
+		annotation SummarizationSetBy = Automatic
+
+	column ed_volume
+		dataType: string
+		lineageTag: 4c04dd51-5795-4a6c-b34a-056c12b11998
+		summarizeBy: none
+		sourceColumn: ed_volume
+		sortByColumn: 'ED Volume Sort PQ'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column median_ed_time_all
+		dataType: double
+		lineageTag: a167b66b-55d0-4b32-a5e6-6cfa995eab0c
+		summarizeBy: sum
+		sourceColumn: median_ed_time_all
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column median_ed_time_discharged
+		dataType: double
+		lineageTag: a74559e3-fbf4-451b-ad64-447b5c52f589
+		summarizeBy: sum
+		sourceColumn: median_ed_time_discharged
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column median_ed_time_psych
+		dataType: double
+		lineageTag: c95570af-8fbf-4492-afca-00ce92a68e4b
+		summarizeBy: sum
+		sourceColumn: median_ed_time_psych
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column median_ed_time_transferred
+		dataType: double
+		lineageTag: 00723d32-3a55-4920-99fd-326e6b70318b
+		summarizeBy: sum
+		sourceColumn: median_ed_time_transferred
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column left_without_being_seen
+		dataType: double
+		lineageTag: d61cfe89-cf71-4393-ad97-27fbc45e53dc
+		summarizeBy: sum
+		sourceColumn: left_without_being_seen
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column hospital_type
+		dataType: string
+		lineageTag: e2285930-2c30-4dbb-a94c-d0f84247b5ce
+		summarizeBy: none
+		sourceColumn: hospital_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column hospital_ownership
+		dataType: string
+		lineageTag: 64fe7213-ee04-4d54-a3ee-3a79d617ac94
+		summarizeBy: none
+		sourceColumn: hospital_ownership
+
+		annotation SummarizationSetBy = Automatic
+
+	column emergency_services
+		dataType: string
+		lineageTag: 6b514999-aae7-4d1e-8d9c-87fe6268c02e
+		summarizeBy: none
+		sourceColumn: emergency_services
+
+		annotation SummarizationSetBy = Automatic
+
+	column hospital_overall_rating
+		dataType: double
+		lineageTag: 85a128dc-62ec-4507-9910-a7b6209e95d7
+		summarizeBy: sum
+		sourceColumn: hospital_overall_rating
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'ED Volume Sort PQ'
+		dataType: int64
+		formatString: 0
+		lineageTag: 21c5e08d-cebd-450f-af11-a88e6c517f31
+		summarizeBy: sum
+		sourceColumn: ED Volume Sort PQ
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'public hospitals' = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("192.168.255.1:5432", "ed_wait_time_analysis"),
+				    public_hospitals = Source{[Schema="public",Item="ed_merged_hospital_metrics"]}[Data],
+				    #"Added Custom" = Table.AddColumn(public_hospitals, "ED Volume Sort", each if [ed_volume] = "low" then 1
+				else if [ed_volume] = "medium" then 2
+				else if [ed_volume] = "high" then 3
+				else if [ed_volume] = "very high" then 4
+				else null),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Added Custom",{{"ED Volume Sort", Int64.Type}}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Changed Type",{{"ED Volume Sort", "ED Volume Sort PQ"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "ED_Wait_Times_Portfolio"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a69aeb88-e908-4df7-a9d8-b0134d9457ec"
+  }
+}

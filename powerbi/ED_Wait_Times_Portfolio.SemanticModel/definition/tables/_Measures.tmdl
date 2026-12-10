@@ -1,0 +1,39 @@
+table _Measures
+	lineageTag: 7391a3df-3712-44a2-aaeb-fa00c7e1cbe9
+
+	measure 'Total Hospitals' = DISTINCTCOUNT('public hospitals'[facility_id])
+		formatString: 0
+		lineageTag: c4312828-c240-46d7-a934-ac2cad702fad
+
+	measure 'ED Visit Data Completeness' = ```
+			DIVIDE([Hospitals Reporting ED Visit Duration],[Total Hospitals],0) 
+			```
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: b528e833-1d7e-4e30-8c7b-b509b6d7060f
+
+	measure 'Avg ED Visit Duration raw' = AVERAGE('public hospitals'[median_ed_time_all])
+		lineageTag: 34762fe5-2865-425b-9462-ac079e50c8b9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Hospitals Reporting ED Visit Duration' = COUNT('public hospitals'[median_ed_time_all])
+		formatString: 0
+		lineageTag: f0636a32-9ccd-45d4-82ae-c987c58130b6
+
+		changedProperty = IsHidden
+
+	measure 'Avg ED Visit Duration' = FORMAT([Avg ED Visit Duration raw], "0") & "min"
+		lineageTag: 398ec6d2-a3bb-4d2e-a20f-c2c04ace9675
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

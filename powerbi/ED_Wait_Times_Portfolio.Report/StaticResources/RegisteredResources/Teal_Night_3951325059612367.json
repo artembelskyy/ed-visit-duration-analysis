@@ -1,0 +1,68 @@
+{
+  "name": "Teal Night ",
+  "textClasses": {
+    "header": {
+      "color": "#CBD5E1"
+    },
+    "callout": {
+      "color": "#CBD5E1"
+    },
+    "label": {
+      "color": "#CBD5E1"
+    },
+    "title": {
+      "color": "#CBD5E1"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "visualTooltip": [
+          {
+            "actionFontColor": {
+              "solid": {
+                "color": "#CBD5E1"
+              }
+            }
+          }
+        ],
+        "visualHeaderTooltip": [
+          {}
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#252B3A"
+              }
+            }
+          }
+        ],
+        "filterCard": [
+          {
+            "$id": "Available",
+            "backgroundColor": {
+              "solid": {
+                "color": "#252B3A"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FAFAFA"
+              }
+            },
+            "transparency": 14
+          }
+        ]
+      }
+    }
+  }
+}

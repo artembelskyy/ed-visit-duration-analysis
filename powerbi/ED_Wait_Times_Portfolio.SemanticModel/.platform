@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "ED_Wait_Times_Portfolio"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7e401843-5bc9-448b-b669-8d8d19e1b0b6"
+  }
+}
