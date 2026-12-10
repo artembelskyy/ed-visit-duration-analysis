@@ -20,7 +20,7 @@ To answer these questions, I used publicly available Centers for Medicare & Medi
 
 ![Emergency Department Visit Overview with hospital counts and ED duration comparisons, as well as state, ownership, and volume filters.](assets/ed_dashboard.png)
 
-The full-dataset dashboard shows **163 minutes** as the rounded mean of reported hospital median ED visit durations. Its slicers support exploring state, ownership, and ED volume together.
+The dashboard shows **163 minutes** as the rounded mean of reported hospital median ED visit durations. Its slicers support exploring state, ownership, and ED volume together.
 
 ## Main Findings
 
