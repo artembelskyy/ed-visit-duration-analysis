@@ -1,8 +1,10 @@
 # Emergency Department Visit Duration Analysis
 
+Welcome, viewer! This is my first, complete data analysis project. It was a multi-week delight of a journey to make this and I've learned a ton in the process, very grateful. Without further ado lets get into it. 
+
 How does ED visit duration vary across hospitals, and what patterns do we see across patient volume, ownership, geography, and hospital ratings?
 
-I used publicly available Centers for Medicare & Medicaid Services (CMS) data to build a hospital-level dataset, explore it in Python, query it in PostgreSQL, and present our comparisons in Power BI. The project covers **4,658 hospitals**, with overall ED duration reported for **4,052 hospitals (87.0%)**.
+To answer these questions, I used publicly available Centers for Medicare & Medicaid Services (CMS) data to build a hospital-level dataset and explore it in Python, query it in PostgreSQL, and present finished analysis in Power BI. This project covers **4,658 hospitals**, with the overall ED visit duration reported for **4,052 hospitals (87.0%)**.
 
 > **[Read the full publication notebook →](publication/ED%20Wait%20Time%20Analysis%20Publication.ipynb)**
 >
@@ -10,7 +12,7 @@ I used publicly available Centers for Medicare & Medicaid Services (CMS) data to
 
 **Tools:** Python, pandas, Matplotlib, Jupyter Notebook, PostgreSQL, SQL, Power Query, DAX, Power BI
 
-## Explore the Project
+## Explore the Project via These Links
 
 - [Download the Power BI report](powerbi/ED_Wait_Times_Portfolio.pbix) to explore the saved dashboard in Power BI Desktop.
 - [Browse the Power BI project](powerbi/ED_Wait_Times_Portfolio.pbip), [report definitions](powerbi/ED_Wait_Times_Portfolio.Report/), and [semantic model](powerbi/ED_Wait_Times_Portfolio.SemanticModel/).
@@ -19,9 +21,9 @@ I used publicly available Centers for Medicare & Medicaid Services (CMS) data to
 
 ## Dashboard
 
-![Emergency Department Visit Overview with hospital counts, ED duration comparisons, and state, ownership, and volume filters.](assets/ed_dashboard.png)
+![Emergency Department Visit Overview with hospital counts and ED duration comparisons, as well as state, ownership, and volume filters.](assets/ed_dashboard.png)
 
-The full-dataset dashboard shows **163 minutes** as the rounded mean of reported hospital medians. Its slicers support exploring state, ownership, and ED volume together.
+The dashboard shows **163 minutes** as the rounded mean of reported hospital median ED visit durations. Its slicers support exploring state, ownership, and ED volume together.
 
 ## Main Findings
 
@@ -131,4 +133,4 @@ The project uses PostgreSQL import mode. Refresh requires a server connection an
 
 ## Acknowledgment
 
-Data are provided by the U.S. Centers for Medicare & Medicaid Services. This independent portfolio project is not affiliated with CMS.
+Data was provided by the U.S. Centers for Medicare & Medicaid Services. This independent portfolio project is not affiliated with CMS.
