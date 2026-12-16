@@ -6,7 +6,7 @@ How do emergency department visit durations in the US vary by patient volume, ow
 
 To answer this question, I pulled some publicly available data directly from the Centers for Medicare & Medicaid Services (CMS) through the CMS Provider Data Catalog API. I cleaned and standardized the data and combined it into a hospital-level dataset to explore in Python, query in PostgreSQL, and visualize in an interactive Power BI dashboard (links included). This project covers **4,658 hospitals**, with the overall ED visit duration reported for **4,052 hospitals (87.0%)**.
 
-> **[Read the full publication notebook →](publication/ED%20Wait%20Time%20Analysis%20Publication.ipynb)**
+> **[Read the full publication notebook →](publication/ED%20Visit%20Duration%20Analysis%20Publication.ipynb)**
 >
 > Follow the complete analysis, from data collection and cleaning to Python exploration, SQL results, and the Power BI dashboard.
 
@@ -87,7 +87,7 @@ python -m pip install -r requirements.txt
 python -m jupyter lab
 ```
 
-Open `publication/ED Wait Time Analysis Publication.ipynb`. To reproduce the reported Python results using the retained data snapshot, run the **Exploratory Data Analysis** section in order, starting with its imports and CSV-loading cells. That section reads the prepared CSV directly.
+Open `publication/ED Visit Duration Analysis Publication.ipynb`. To reproduce the reported Python results using the retained data snapshot, run the **Exploratory Data Analysis** section in order, starting with its imports and CSV-loading cells. That section reads the prepared CSV directly.
 
 The download cells retrieve CMS data again, and the export cells write to their specified CSV paths. A fresh CMS release may differ from the saved snapshot and produce different results. Use separate output files if refreshing the data while retaining the published snapshot.
 
