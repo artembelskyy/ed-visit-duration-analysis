@@ -2,9 +2,9 @@
 
 Hello and welcome to my real-world data analysis project. It was a multi-week delight of a journey to make it, and I've learned a ton along the way. I'm very grateful and excited to share the full process and the results. Let's get into it.
 
-How do Emergency Department visit durations in the US vary by patient volume, ownership, location, and hospital rating?
+How do emergency department visit durations in the US vary by patient volume, ownership, location, and hospital rating?
 
-To answer this question, I pulled some publicly available data directly from Centers for Medicare & Medicaid Services (CMS) through the CMS Provider Data Catalog API. I cleaned and standardized the data, and combined it into a hospital-level dataset to explore in Python, query in PostgreSQL, and visualize in an interactive Power BI dashboard (links included). This project covers **4,658 hospitals**, with the overall ED visit duration reported for **4,052 hospitals (87.0%)**.
+To answer this question, I pulled some publicly available data directly from the Centers for Medicare & Medicaid Services (CMS) through the CMS Provider Data Catalog API. I cleaned and standardized the data and combined it into a hospital-level dataset to explore in Python, query in PostgreSQL, and visualize in an interactive Power BI dashboard (links included). This project covers **4,658 hospitals**, with the overall ED visit duration reported for **4,052 hospitals (87.0%)**.
 
 > **[Read the full publication notebook →](publication/ED%20Wait%20Time%20Analysis%20Publication.ipynb)**
 >
@@ -38,7 +38,7 @@ These findings describe associations. The group comparisons do not adjust for di
 
 | CMS dataset | Contribution |
 |---|---|
-| [Timely and Effective Care — Hospital](https://data.cms.gov/provider-data/dataset/yv7e-xc69) | ED volume, hospital-reported median visit durations, and the percentage who left before being seen |
+| [Timely and Effective Care — Hospital](https://data.cms.gov/provider-data/dataset/yv7e-xc69) | ED volume, hospital-reported median visit durations, and the percentage of patients who left before being seen |
 | [Hospital General Information](https://data.cms.gov/provider-data/dataset/xubh-q36u) | Hospital type, ownership, emergency services availability, and overall rating |
 
 The retained raw data records these reporting periods:
