@@ -3,7 +3,7 @@
   "artifacts": [
     {
       "report": {
-        "path": "ED_Wait_Times_Portfolio.Report"
+        "path": "ED_Visit_Duration_Analysis.Report"
       }
     }
   ],

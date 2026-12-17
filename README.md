@@ -14,8 +14,8 @@ To answer this question, I pulled some publicly available data directly from the
 
 ## Explore the Project via These Links
 
-- [Download the Power BI report](powerbi/ED_Wait_Times_Portfolio.pbix) to explore the saved dashboard in Power BI Desktop.
-- [Browse the Power BI project](powerbi/ED_Wait_Times_Portfolio.pbip), [report definitions](powerbi/ED_Wait_Times_Portfolio.Report/), and [semantic model](powerbi/ED_Wait_Times_Portfolio.SemanticModel/).
+- [Download the Power BI report](powerbi/ED_Visit_Duration_Analysis.pbix) to explore the saved dashboard in Power BI Desktop.
+- [Browse the Power BI project](powerbi/ED_Visit_Duration_Analysis.pbip), [report definitions](powerbi/ED_Visit_Duration_Analysis.Report/), and [semantic model](powerbi/ED_Visit_Duration_Analysis.SemanticModel/).
 - [Read the annotated Python scripts](src/) and [SQL queries](sql/).
 - [View the data dictionary](data/raw/ed_data_dictionary.csv).
 
@@ -116,7 +116,7 @@ The ownership query casts the average to `NUMERIC` before rounding so PostgreSQL
 
 ### Power BI
 
-Open `powerbi/ED_Wait_Times_Portfolio.pbix` in Power BI Desktop to explore the saved report. To inspect the project source, open the PBIP while keeping its companion Report and SemanticModel folders beside it.
+Open `powerbi/ED_Visit_Duration_Analysis.pbix` in Power BI Desktop to explore the saved report. To inspect the project source, open the PBIP while keeping its companion Report and SemanticModel folders beside it.
 
 The project uses PostgreSQL import mode. Refresh requires a server connection and credentials for your environment, with the source pointing to `public.ed_merged_hospital_metrics` in `ed_wait_time_analysis`. The model keeps its existing display name, `public hospitals`, for its DAX references.
 
