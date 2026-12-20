@@ -2,7 +2,7 @@
 
 How do emergency department visit durations in the US vary by patient volume, ownership, location, and hospital rating?
 
-To answer this question, I pulled some publicly available data directly from the Centers for Medicare & Medicaid Services (CMS) through the CMS Provider Data Catalog API. I cleaned and standardized the data and combined it into a hospital-level dataset to explore in Python, query in PostgreSQL, and visualize in an interactive Power BI dashboard (links included). This project covers **4,658 hospitals**, with the overall ED visit duration reported for **4,052 hospitals (87.0%)**.
+To answer this question, I pulled public data directly from the Centers for Medicare & Medicaid Services (CMS) through the CMS Provider Data Catalog API. I cleaned and standardized the data and combined it into a hospital-level dataset to explore in Python, query in PostgreSQL, and visualize in an interactive Power BI dashboard. This project covers **4,658 hospitals**, with the overall ED visit duration reported for **4,052 hospitals (87.0%)**.
 
 > **[Read the full publication notebook →](publication/ED%20Visit%20Duration%20Analysis%20Publication.ipynb)**
 >
